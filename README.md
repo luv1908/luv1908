@@ -28,7 +28,8 @@ Development of a simplified kinematic model of the da Vinci SP surgical robot, i
 
 Design and comparison of closed-loop controllers (discrete PID, MPC, and MPC with integral action and dose constraints) that automatically adjust warfarin dosing to keep the INR at the target value of 2.5. Evaluated in silico on a nonlinear PK-PD patient model and on a population of 100 virtual patients, analyzing how a fixed controller copes with inter-patient variability.
 
-My contribution: Group university project (Control of Biological Systems, University of Padua). I implemented the controllers and the Simulink closed-loop schemes in MATLAB.
+**My contribution:** Group university project (Control of Biological Systems, University of Padua). I implemented the controllers and the Simulink closed-loop schemes in MATLAB.
+
 [View repository](https://github.com/luv1908/Warfarin-INR-Closed-Loop-Control)
 
 *More projects will be added as they are progressively documented and published.*
